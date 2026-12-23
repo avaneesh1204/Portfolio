@@ -6,6 +6,15 @@ I'm an electrochemist with an MS in Chemistry (electrochemistry focus) from the 
 
 ## Projects
 
+### Battery life prediction with machine learning (2026)
+
+I built a scikit-learn model that predicts how many cycles a lithium-ion cell will last from its first 100 cycles, using the public Severson 2019 dataset.
+
+- Trained on 41 cells and tested on 83 cells it had never seen.
+- Average error was 14.4% on the first test set and 10.2% on a later batch. Giving every cell the same guess was off by 35% and 36%.
+
+Code and data: [battery-life-prediction](https://github.com/avaneesh1204/battery-life-prediction)
+
 ### NASA battery aging analysis (2026)
 
 I wrote a Python tool that turns NASA's aging tests on four lithium-ion cells into a full cycling report, with 12 metrics for every cycle.
@@ -40,11 +49,20 @@ I led a 4-person university and industry team that studied why zinc anodes corro
 
 Code and data: [zincate-cv-calibration](https://github.com/avaneesh1204/zincate-cv-calibration)
 
-### Lithium-ion, fuel cell and electrolyzer labs, University of Oregon (2025 to 2026)
+### PEM electrolyzer analysis, University of Oregon (2026)
+
+My lab group built and tested PEM water electrolyzer cells with three platinum loadings, and I analyzed the data in Python.
+
+- Reached 2.3 A/cm² at 2.0 V. Cells with 0.3 and 0.6 mg/cm² of platinum performed the same, and 0.9 was slightly worse.
+- Separated the losses at 1 A/cm² into about 0.35 V of reaction kinetics and 0.19 V of ohmic resistance.
+- Impedance and the Tafel slope gave the same charge transfer resistance, 0.28 ohm cm² at 1.5 V.
+
+Code and data: [pem-electrolyzer-analysis](https://github.com/avaneesh1204/pem-electrolyzer-analysis)
+
+### Lithium-ion and fuel cell labs, University of Oregon (2025 to 2026)
 
 - Built and cycled NMC532 and graphite coin cells, then studied them with EIS, GITT and dQ/dV.
 - Tested a 4-cell PEM fuel cell stack at 3 gas flow rates to separate its kinetic, ohmic and mass transport losses.
-- Reached 2.3 A/cm² at 2.0 V on a PEM electrolyzer. Cells with 0.3 and 0.6 mg/cm² of platinum performed the same, and 0.9 was slightly worse.
 
 ### Electrochemical CO₂ capture, Yan Lab, University of Delaware (2024 to 2025)
 
@@ -80,4 +98,4 @@ Senior design project, team of 3.
 
 ## Tools
 
-Python (pandas, NumPy, SciPy, matplotlib), MATLAB, COMSOL, Aspen, JMP, SQL, Arduino, Autodesk Fusion
+Python (pandas, NumPy, SciPy, scikit-learn, matplotlib), MATLAB, COMSOL, Aspen, JMP, SQL, Arduino, Autodesk Fusion
