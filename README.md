@@ -6,6 +6,15 @@ I'm an electrochemist with an MS in Chemistry (electrochemistry focus) from the 
 
 ## Projects
 
+### NASA battery aging analysis (2026)
+
+I wrote a Python tool that turns NASA's aging tests on four lithium-ion cells into a full cycling report, with 12 metrics for every cycle.
+
+- Finds each cell's fade rate and the cycle where it drops below 80% capacity, which ranged from 61 to 124.
+- Flags abnormal cycles automatically. Many of them come after long rests, when a cell gets some capacity back.
+
+Code and data: [nasa-battery-aging](https://github.com/avaneesh1204/nasa-battery-aging)
+
 ### Battery R&D at Enzinc (2026)
 
 I developed Enzinc's second-generation zinc anode for nickel-zinc batteries. I led a 10-person team through its 6-month preliminary design review, which finished all 23 milestones 1 month early and ended in a GO decision to scale up the design.
