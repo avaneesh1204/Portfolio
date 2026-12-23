@@ -59,6 +59,15 @@ My lab group built and tested PEM water electrolyzer cells with three platinum l
 
 Code and data: [pem-electrolyzer-analysis](https://github.com/avaneesh1204/pem-electrolyzer-analysis)
 
+### Rotating disk electrode analysis, University of Oregon (2025)
+
+My lab group ran a rotating disk electrode at 5 speeds, and I analyzed the currents in Python to get diffusion coefficients.
+
+- Measured ferricyanide, ferrocyanide and Fe(II) with Koutecký-Levich fits (R² of 0.999 or higher).
+- The ferricyanide value was about 23% above the published one.
+
+Code and data: [rotating-disk-electrode](https://github.com/avaneesh1204/rotating-disk-electrode)
+
 ### Lithium-ion and fuel cell labs, University of Oregon (2025 to 2026)
 
 - Built and cycled NMC532 and graphite coin cells, then studied them with EIS, GITT and dQ/dV.
