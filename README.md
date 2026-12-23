@@ -29,6 +29,8 @@ I led a 4-person university and industry team that studied why zinc anodes corro
 - Designed two ways to measure the hydrogen released by corrosion, GC-MS and a dual working electrode. They agreed within 5%.
 - Presented the work as first author of the poster "Electrochemical Quantification of ZnO Dissolution from 3D Sponge Anodes".
 
+Code and data: [zincate-cv-calibration](https://github.com/avaneesh1204/zincate-cv-calibration)
+
 ### Lithium-ion, fuel cell and electrolyzer labs, University of Oregon (2025 to 2026)
 
 - Built and cycled NMC532 and graphite coin cells, then studied them with EIS, GITT and dQ/dV.
