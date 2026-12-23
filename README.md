@@ -16,7 +16,7 @@ I developed Enzinc's second-generation zinc anode for nickel-zinc batteries. I l
 - Cut rejected anodes by about 30% and coating thickness variation by 35%.
 - Built and tested 200+ cells and took apart 50+ of them to find out why they failed.
 - Built a model that predicts maximum discharge power. It was within 2% on 10 new cells.
-- Built a laser rig that maps anode sheet thickness in about 5 minutes. By hand it took 45. I coded it in Arduino and Python.
+- Built a rig that maps anode sheet thickness in about 5 minutes. By hand it took 45. A laser measures the thickness, a wheel connected to an Arduino tracks the position, and my Python code draws the map and flags unusable areas.
 - Wrote a Python pipeline that flags abnormal cycles and cut test data reporting from 3 hours to under 5 minutes.
 
 The code and data belong to Enzinc, so they are not in this repository.
