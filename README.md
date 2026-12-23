@@ -33,7 +33,7 @@ I led a 4-person university and industry team that studied why zinc anodes corro
 
 - Built and cycled NMC532 and graphite coin cells, then studied them with EIS, GITT and dQ/dV.
 - Tested a 4-cell PEM fuel cell stack at 3 gas flow rates to separate its kinetic, ohmic and mass transport losses.
-- Reached 2.1 A/cm² at 2.0 V on a PEM electrolyzer and picked the best of 3 platinum loadings from EIS and Tafel data.
+- Reached 2.3 A/cm² at 2.0 V on a PEM electrolyzer. Cells with 0.3 and 0.6 mg/cm² of platinum performed the same, and 0.9 was slightly worse.
 
 ### Electrochemical CO₂ capture, Yan Lab, University of Delaware (2024 to 2025)
 
