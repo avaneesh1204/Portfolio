@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36764862/README.md)
 # Avaneesh Anand
 
 I'm an electrochemist with an MS in Chemistry (electrochemistry focus) from the University of Oregon and a BS in Chemical Engineering from the University of Delaware. I work on batteries, electrolyzers and fuel cells, and I use Python to turn test data into results.
