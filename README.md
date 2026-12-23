@@ -8,7 +8,7 @@ I'm an electrochemist with an MS in Chemistry (electrochemistry focus) from the 
 
 ### Battery R&D at Enzinc (2026)
 
-I developed Enzinc's second-generation zinc anode for nickel-zinc batteries. I led its preliminary design review, which ended in a GO decision to scale up the design.
+I developed Enzinc's second-generation zinc anode for nickel-zinc batteries. I led a 10-person team through its 6-month preliminary design review, which finished all 23 milestones 1 month early and ended in a GO decision to scale up the design.
 
 - Raised cell cycle life by 30% with a new anode surface treatment.
 - Raised cycle life by 8% by reformulating the electrolyte, using hydrogen-suppressing additives and testing different concentrations.
@@ -33,13 +33,14 @@ I led a 4-person university and industry team that studied why zinc anodes corro
 
 - Built and cycled NMC532 and graphite coin cells, then studied them with EIS, GITT and dQ/dV.
 - Tested a 4-cell PEM fuel cell stack at 3 gas flow rates to separate its kinetic, ohmic and mass transport losses.
-- Reached 2.1 A/cm² at 2.0 V on a PEM electrolyzer.
+- Reached 2.1 A/cm² at 2.0 V on a PEM electrolyzer and picked the best of 3 platinum loadings from EIS and Tafel data.
 
 ### Electrochemical CO₂ capture, Yan Lab, University of Delaware (2024 to 2025)
 
 - Raised CO₂ capture electron efficiency from 39% to 64%, a lab record.
 - Used a Python model and Bayesian optimization to choose the next interlayer thickness to test.
 - Compared 45+ coated membranes made by 5 coating methods.
+- My interlayer thickness experiments are acknowledged in the group's 2026 paper, J. Electrochem. Soc. 173, 074506.
 
 ### Hydrogen and renewable power for a 5 GW data center, University of Delaware (2025)
 
@@ -47,6 +48,24 @@ Senior design project, team of 3.
 
 - Sized solar, wind and battery storage in NREL SAM, and 60 MW of alkaline electrolyzers.
 - Showed a positive NPV in 5 years and a 30% IRR over 15 years.
+- Designed a methanation loop in Aspen that turns captured CO₂ and stored hydrogen into about 743 kg/h of methane.
+
+### Process design projects, University of Delaware (2024 to 2025)
+
+- Distillation: my 5-person team ran a 12-tray pilot column that made 98.5 wt% methanol from a waste stream.
+- Aspen Plus: with a partner, converged three plant models. A three-effect evaporator cut steam use by 67% against a single effect.
+- Lithium extraction: my 4-person team designed a contactor to recover 90% of the lithium from Salton Sea brine.
+
+### Water treatment chemistry, Metichem (2025)
+
+- Ran jar tests on customer wastewater that led to 2 customer orders.
+- Led on-site assessments of RO, boiler and cooling-tower plants and found 15+ risks, each with a fix.
+- Set FTIR reference standards for 10 core products, used to check each new raw material lot.
+
+### Oilfield chemicals, Oilplus (2022 to 2023)
+
+- Reformulated 8 oilfield chemicals and compared them with the originals in 50+ tests, working with 3 engineers.
+- Helped design the continuous blending plant used as the baseline for the company's 2023 scale-up, including its mass balances, PFD and P&ID.
 
 ## Tools
 
