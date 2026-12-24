@@ -6,6 +6,16 @@ I'm an electrochemist with an MS in Chemistry (electrochemistry focus) from the 
 
 ## Projects
 
+### Cell voltage and temperature model (2026)
+
+I built an electrothermal model in Python and MATLAB that predicts a lithium-ion cell's voltage and temperature from the current, using public test data from Phillip Kollmeyer (2018).
+
+- Tested once on a drive cycle it had never seen. The error (RMS) was 0.39 °C and 17.6 mV.
+- Both versions give the same errors on that test.
+- Used it to compare 2 battery sizes and 2 ways of charging for a made-up forklift shift. The 24 kWh battery only finished the shift if it was charged in the breaks.
+
+Code and data: [cell-voltage-temperature-model](https://github.com/avaneesh1204/cell-voltage-temperature-model)
+
 ### Battery life prediction with machine learning (2026)
 
 I built a scikit-learn model that predicts how many cycles a lithium-ion cell will last from its first 100 cycles, using the public Severson 2019 dataset.
